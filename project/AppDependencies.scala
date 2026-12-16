@@ -4,7 +4,7 @@ object AppDependencies {
 
   val hmrcMongoVersion = "2.15.0"
   val play             = "30"
-  val bootstrapVersion = "10.9.0"
+  val bootstrapVersion = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     "com.github.java-json-tools" % "json-schema-validator"         % "2.2.14",
